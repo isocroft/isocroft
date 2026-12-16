@@ -1,29 +1,28 @@
 ## Hi there 👋
 
-<h3 align="center">I love puzzles and experiments. I have 7+ years of experience building software systems in <em>EdTech, FinTech, E-commerceTech and ProductivityTech</em>. <br> Also, i am an <a href="https://oparand-home.surge.sh/products.html">upcoming indie hacker</a>. <br> I build beautiful software (mostly dev tooling) that works on the web! 😎🙌🏾. <br><br><br>You can find me on <a href="https://www.youtube.com/@ppowtech">my YouTube channel</a> or <a href="https://isocroft.medium.com/">my Medium blog</a> yapping about software and other stuff!</h3>
+<h3 align="center">I love puzzles and experiments. I have 5+ years of experience building software systems in <em>EdTech, FinTech, E-commerceTech and ProductivityTech</em>. <br> Also, i am an <a href="https://oparand-home.surge.sh/products.html">upcoming indie hacker</a>. <br> I build beautiful software (mostly dev tooling) that works on the web! 😎🙌🏾. <br><br><br>You can find me on <a href="https://www.youtube.com/@ppowtech">my YouTube channel</a> or <a href="https://isocroft.medium.com/">my Medium blog</a> yapping about software and other stuff!</h3>
 
 <br><br><br>
 
 <div align="center">
 
 >🥽 I'm very good at debugging and troubleshooting software bugs and defects.<br>
->🎒 I'm also very productive with no-code tools (**Zapier, AirTable, Metabase and Webflow**).<br>
->🔭 I’m currently actively working on [**react-busser**](https://github.com/codesplinta/busser), [**react-busser-headless-ui**](https://github.com/isocroft/react-busser-headless-ui), [**ontology-to-schema-gen**](https://github.com/isocroft/ontology-to-schema-gen) and [**antro**](https://github.com/coolandcodes/antro) and other side projects.<br>
->🎱 I really want to get back to tinkering/working with electronics and PCB circuits + SCADA/PLC programming with Structured Text<br>
->🌱 I’m currently learning [**Rust**](https://rust-lang.org/), [**Golang**](https://go.dev/) and [**Elixir**](https://elixir-lang.org/)<br>
->👯 I’m looking to collaborate on [**laravel-groquel**](https://github.com/isocroft/laravel-groquel) and [**Kryeion**](https://github.com/stitchng/Kryeion) <br>
->🤔 I’m looking for help with [**pptx**](https://github.com/isocroft/pptx)<br>
+>🎒 I'm also very productive with no-code tools (**Zapier, Metabase and Webflow**).<br>
+>🔭 I’m currently actively working on side projects like: [**react-busser**](https://github.com/codesplinta/busser), [**react-busser-headless-ui**](https://github.com/isocroft/react-busser-headless-ui), [**ontology-to-schema-gen**](https://github.com/isocroft/ontology-to-schema-gen) and [**antro**](https://github.com/coolandcodes/antro), [**tallaq**](https://github.com/isocroft/tallaq), [**zhorn**](https://github.com/codesplita/zhorn) and others.<br>
+>🎱 I really want to get back to tinkering/working with electronics and PCB circuits + SCADA/PLC programming.<br>
+>🌱 I’m currently learning [**Rust**](https://rust-lang.org/) and [**Elixir**](https://elixir-lang.org/).<br>
+>👯 I’m looking to collaborate on [**laravel-groquel**](https://github.com/isocroft/laravel-groquel) and [**tallaq**](https://github.com/isocroft/tallaq) <br>
+>🤔 I’m looking for help with [**pptx**](https://github.com/isocroft/pptx) <br>
 >💯 I currently volunteer at [**@sysdsgn**](https://www.linkedin.com/company/sysconf-by-sysdsgn/) to help spread the word about how awesome African software engineers are!!<br>
 >📫 How to reach me: isocroft\[art\]gmail\[dort\]com<br>
->⚡ Fun fact: Music hobbyist, Gadget freak, I love me some "je ne sais quoi" moments 😂
+>⚡ Fun fact: Music hobbyist, Gadget freak, Bohemian; I love me some "je ne sais quoi" moments 😂
 
 <br><br><br>
 
 <p align="left">
 💬 Ask me about:<br><br>
-   - <b>Useful Software Testing</b><br>
    - <b>Modular Monoliths/Modular Microservices</b><br>
-   - <b>Web Application Security</b><br>
+   - <b>Web Application Security (Cloud + Systems)</b><br>
    - <b>Web Application Performance Tunning</b><br>
    - <b>Sotfware Concurrency Control</b><br>
    - <b>Data Structures + Algorithms</b><br>
@@ -41,8 +40,6 @@
 <p align= "center"><b>My tech stack toolbox 🛠 includes the following:</p>
 
 
-<!-- ## Upcoming Languages -->
-<!--<code><img height="30" src="https://cdn.simpleicons.org/go"></code>--> 
 
 <!-- ## Upcoming Frameworks -->
 <!--<code><img height="30" src="https://res.cloudinary.com/dgqfojhx4/image/upload/v1674506214/brimble-assets/nuxt_jezlae.svg"></code>-->
