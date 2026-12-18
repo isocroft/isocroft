@@ -2,6 +2,10 @@
 
 <h3 align="center">I love puzzles and experiments. I have 5+ years of experience building software systems in <em>EdTech, FinTech, E-commerceTech and ProductivityTech</em>. <br> Also, i am an <a href="https://oparand-home.surge.sh/products.html">upcoming indie hacker</a>. <br> I build beautiful software (mostly dev tooling) that works on the web! 😎🙌🏾. <br><br><br>You can find me on <a href="https://www.youtube.com/@ppowtech">my YouTube channel</a> or <a href="https://isocroft.medium.com/">my Medium blog</a> yapping about software and other stuff!</h3>
 
+<br><br>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=isocroft&theme=0)](https://git-wrapped.com/profiles/isocroft)
+
 <br><br><br>
 
 <div align="center">
